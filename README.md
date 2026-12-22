@@ -6,7 +6,6 @@
 
 [![Скачать APK](https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C_APK-A8BEFF?style=for-the-badge&labelColor=202335)](https://github.com/89089146800sami-ui/images-to-pdf/releases/latest/download/app-release.apk)
 [![Последняя версия](https://img.shields.io/github/v/release/89089146800sami-ui/images-to-pdf?style=for-the-badge&label=Версия&color=A8BEFF&labelColor=202335)](https://github.com/89089146800sami-ui/images-to-pdf/releases/latest)
-[![Скачивания](https://img.shields.io/github/downloads/89089146800sami-ui/images-to-pdf/total?style=for-the-badge&label=Скачивания&color=A8BEFF&labelColor=202335)](https://github.com/89089146800sami-ui/images-to-pdf/releases)
 
 [Установка](#установка) · [Возможности](#возможности) · [Как пользоваться](#как-пользоваться) · [Сборка](#сборка-из-исходников) · [Сообщить об ошибке](https://github.com/89089146800sami-ui/images-to-pdf/issues/new)
 
