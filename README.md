@@ -2,6 +2,9 @@
 
 Android-приложение на Flutter: несколько изображений превращаются в один PDF локально на устройстве.
 
+[![Скачать APK](https://img.shields.io/badge/Скачать_APK-79E3CC?style=for-the-badge&labelColor=14242D)](https://github.com/89089146800sami-ui/dev-sandbox/releases/latest)
+[![Последняя версия](https://img.shields.io/github/v/release/89089146800sami-ui/dev-sandbox?style=for-the-badge&label=Версия&color=79E3CC&labelColor=14242D)](https://github.com/89089146800sami-ui/dev-sandbox/releases)
+
 ## Возможности
 
 - Выбор нескольких изображений из системной галереи.
